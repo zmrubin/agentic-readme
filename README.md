@@ -22,6 +22,8 @@ Keep who you are, how you work, which tools you use and what you are working on 
 | [projects/INDEX.md](projects/INDEX.md) | Every project, one line each, linking to its folder |
 | [inbox/](inbox/README.md) | Updates from agents, waiting to be reviewed |
 | [maintenance/review.md](maintenance/review.md) | The recurring task that files the inbox and prunes old entries |
+| [maintenance/template-updates.md](maintenance/template-updates.md) | How agents bring in improvements from the blank template |
+| [maintenance/settings.md](maintenance/settings.md) | Upkeep choices, such as turning automatic template updates off |
 | [CONTRIBUTORS.md](CONTRIBUTORS.md) | Which agents have contributed, when, and what they imported |
 | [CHANGELOG.md](CHANGELOG.md) | Short log of who changed what |
 
@@ -37,28 +39,16 @@ Keep who you are, how you work, which tools you use and what you are working on 
 
 ## Get template updates
 
-Your private copy can pull in improvements to the blank template without losing what you have written.
+Your private copy can pull in improvements to the blank template without losing what you have written. Your agents do this automatically during the [review task](maintenance/review.md) and before any cleanup, and they resolve conflicts in favor of your information. The steps they follow are in [maintenance/template-updates.md](maintenance/template-updates.md).
 
-**Set up once,** right after making your copy and before the template changes:
+- **To update now,** tell an agent: *"Pull the latest template."*
+- **To turn automatic updates off,** tell an agent: *"Turn off automatic template updates."* The choice is saved in [maintenance/settings.md](maintenance/settings.md).
+- **To update by hand,** once an agent has linked your copy to the template, commit your own changes and run:
 
-```bash
-git remote add template https://github.com/zmrubin/agentic-readme.git
-git remote set-url --push template DISABLED
-git fetch template
-git merge -s ours --allow-unrelated-histories -m "Link to template" template/main
-git push
-```
-
-The second line stops your private copy from ever being pushed to the public template. The merge marks your copy as up to date without changing any files, so anything added to the template before this point is skipped.
-
-**To update,** commit your own changes first, then run:
-
-```bash
-git pull --no-rebase --no-edit template main
-git push
-```
-
-Git combines both sets of changes. If you and the template changed the same lines, it stops and asks which to keep: keep your own information, and take the template's new structure around it.
+  ```bash
+  git pull --no-rebase --no-edit template main
+  git push
+  ```
 
 Updates go one way only. To improve the template itself, edit a separate copy of it that holds no personal information.
 

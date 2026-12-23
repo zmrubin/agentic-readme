@@ -38,6 +38,8 @@ What the owner tells you now overrides anything written here.
 
 Inbox entries are merged into the main files by a separate [review task](maintenance/review.md). Do not merge your own unless the owner asks.
 
+Before you reorganize or clean up this repository, bring in the latest template by following [maintenance/template-updates.md](maintenance/template-updates.md). It checks whether the owner has turned automatic updates off, and explains how to resolve conflicts.
+
 In shared files and the inbox, save facts that will still matter in a month and would help a different agent. Leave out one-off task details and anything a project's own repository already records.
 
 ## Rules
