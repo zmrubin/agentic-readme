@@ -1,0 +1,2 @@
+# Keep both sides when template updates and local entries meet
+CHANGELOG.md merge=union

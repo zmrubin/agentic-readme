@@ -16,6 +16,14 @@ status: blank
 |---|---|---|---|---|
 | [agent] | [desktop, web, CLI, phone, server] | [kinds of work] | [read and write, read only, no] | [daily, weekly, monthly, rare] |
 
+## Subscriptions
+
+*AI plans the owner has. Leave out prices, renewal dates and account numbers unless the owner asks for them. Current usage changes too quickly to record here.*
+
+| Provider | Plan | Used for | Limits reset | Where to check usage | Status |
+|---|---|---|---|---|---|
+| [provider] | [plan name] | [main uses] | [every 5 hours, weekly, monthly] | [app setting or command] | [active, trial, cancelled] |
+
 ## Automations
 
 | Task | Agent | Schedule | What it does |

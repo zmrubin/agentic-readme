@@ -9,7 +9,7 @@ duty: <active, paused or retired>
 platform: <Claude Code, ChatGPT, Grok or other>
 model: <model name, or platform default>
 runs_on: <this computer, a server, or the provider's cloud>
-billed_to: <subscription or API account name, never a key>
+billed_to: <provider and plan from agents/setups.md, or API account name, never a key>
 schedule: <on request, or when it runs>
 reports_to: <owner, or another agent>
 ---

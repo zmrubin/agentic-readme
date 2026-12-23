@@ -14,7 +14,7 @@ Keep who you are, how you work, which tools you use and what you are working on 
 | [context/about-me.md](context/about-me.md) | Who the owner is |
 | [context/working-style.md](context/working-style.md) | How the owner likes to work, in summary |
 | [context/style-notes/](context/style-notes/README.md) | Detailed style notes, one topic per file, added over time |
-| [agents/setups.md](agents/setups.md) | The agent platforms the owner uses, and automations |
+| [agents/setups.md](agents/setups.md) | The agent platforms and AI subscriptions the owner has, and automations |
 | [agents/regular-staff/](agents/regular-staff/README.md) | Named agents with a standing job. Each has a folder for its profile, instructions, notes and files |
 | [tools/connectors.md](tools/connectors.md) | MCP servers, connectors and integrations, with how often each is used |
 | [tools/tools.md](tools/tools.md) | Apps, CLIs and services, with how often each is used |
@@ -34,6 +34,33 @@ Keep who you are, how you work, which tools you use and what you are working on 
 3. Repeat with each other agent you use. Each one adds what it already knows about you.
 4. Connect your agents, as described next.
 5. Schedule the [review task](maintenance/review.md).
+
+## Get template updates
+
+Your private copy can pull in improvements to the blank template without losing what you have written.
+
+**Set up once,** right after making your copy and before the template changes:
+
+```bash
+git remote add template https://github.com/zmrubin/agentic-readme.git
+git remote set-url --push template DISABLED
+git fetch template
+git merge -s ours --allow-unrelated-histories -m "Link to template" template/main
+git push
+```
+
+The second line stops your private copy from ever being pushed to the public template. The merge marks your copy as up to date without changing any files, so anything added to the template before this point is skipped.
+
+**To update,** commit your own changes first, then run:
+
+```bash
+git pull --no-rebase --no-edit template main
+git push
+```
+
+Git combines both sets of changes. If you and the template changed the same lines, it stops and asks which to keep: keep your own information, and take the template's new structure around it.
+
+Updates go one way only. To improve the template itself, edit a separate copy of it that holds no personal information.
 
 ## Connect an agent
 

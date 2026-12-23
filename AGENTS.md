@@ -19,7 +19,7 @@ If you are one of the [regular staff](agents/regular-staff/README.md), also read
 | A project's background | [projects/INDEX.md](projects/INDEX.md), then that project's folder |
 | Which connector or tool to use | [tools/connectors.md](tools/connectors.md), [tools/tools.md](tools/tools.md) |
 | Who does what, or who to hand work to | [agents/regular-staff/](agents/regular-staff/README.md) |
-| Which agent platforms the owner uses | [agents/setups.md](agents/setups.md) |
+| Which agent platforms and AI subscriptions the owner has | [agents/setups.md](agents/setups.md) |
 | Very recent facts that are not filed yet | [inbox/](inbox/README.md) |
 
 Skip files marked `status: blank`. If `about-me.md` is blank, offer to run the [first-time setup](README.md#first-time-setup).
