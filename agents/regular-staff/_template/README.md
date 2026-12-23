@@ -18,6 +18,8 @@ reports_to: <owner, or another agent>
 
 **Job:** [one sentence]
 
+**Job context:** [notes](notes.md) · [files](files/README.md)
+
 **Why this model:** [reason, so it can be reconsidered when newer models arrive]
 
 ## Responsibilities
@@ -38,7 +40,10 @@ reports_to: <owner, or another agent>
 
 ```text
 Your job: <responsibility>.
-Before starting, read: <files>.
+Before starting, read AGENTS.md in the Agentic README at <PATH OR URL>, then
+your own folder there: agents/regular-staff/<name>/.
+Save what only your job needs in that folder. Save what other agents would need
+to inbox/.
 Produce: <output, format and where to put it>.
 Done means: <checks>.
 Stop and ask when: <situations>.

@@ -15,7 +15,7 @@ Keep who you are, how you work, which tools you use and what you are working on 
 | [context/working-style.md](context/working-style.md) | How the owner likes to work, in summary |
 | [context/style-notes/](context/style-notes/README.md) | Detailed style notes, one topic per file, added over time |
 | [agents/setups.md](agents/setups.md) | The agent platforms the owner uses, and automations |
-| [agents/regular-staff/](agents/regular-staff/README.md) | Named agents with a standing job: model, platform, responsibilities, instructions |
+| [agents/regular-staff/](agents/regular-staff/README.md) | Named agents with a standing job. Each has a folder for its profile, instructions, notes and files |
 | [tools/connectors.md](tools/connectors.md) | MCP servers, connectors and integrations, with how often each is used |
 | [tools/tools.md](tools/tools.md) | Apps, CLIs and services, with how often each is used |
 | [tools/retired.md](tools/retired.md) | Tools removed from the active lists |

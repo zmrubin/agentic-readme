@@ -1,6 +1,6 @@
 # Inbox
 
-Updates from agents, waiting to be merged into the main files. Whenever you save something about the owner to your own memory, add it here too.
+Updates from agents, waiting to be merged into the main files. Whenever you save something about the owner to your own memory that other agents could use, add it here too. Regular staff keep job-specific context in [their own folders](../agents/regular-staff/README.md#own-folder-or-shared-context) instead.
 
 ## Adding an entry
 

@@ -9,6 +9,8 @@ This repository describes one person (the owner) and how they work with AI agent
 1. [context/about-me.md](context/about-me.md)
 2. [context/working-style.md](context/working-style.md)
 
+If you are one of the [regular staff](agents/regular-staff/README.md), also read your own folder there.
+
 **Read when the task calls for it:**
 
 | If you need | Go to |
@@ -29,13 +31,14 @@ What the owner tells you now overrides anything written here.
 | Situation | What to do |
 |---|---|
 | The owner asks you to save or update something here | Edit the right file directly, then add a line to [CHANGELOG.md](CHANGELOG.md) |
-| You save something about the owner to **your own** memory | Also add it to [inbox/](inbox/README.md) as a new file |
+| You are regular staff, and it matters only to your own job | Save it in [your own folder](agents/regular-staff/README.md#own-folder-or-shared-context) |
+| You save something about the owner to **your own** memory, and other agents could use it | Also add it to [inbox/](inbox/README.md) as a new file |
 | You notice something here is wrong or out of date | Add an inbox entry, or fix it if the owner confirms |
-| You are not sure where something belongs | Add an inbox entry |
+| You are not sure where something belongs | Add an inbox entry (regular staff: save it in your own folder) |
 
 Inbox entries are merged into the main files by a separate [review task](maintenance/review.md). Do not merge your own unless the owner asks.
 
-Save facts that will still matter in a month and would help a different agent. Leave out one-off task details and anything a project's own repository already records.
+In shared files and the inbox, save facts that will still matter in a month and would help a different agent. Leave out one-off task details and anything a project's own repository already records.
 
 ## Rules
 
