@@ -54,7 +54,7 @@ If an agent cannot open files or repositories, paste in the files it needs. Ask 
 
 1. **Check that the repository is private** or exists only locally. If it is public, or you cannot tell, stop and ask the owner before writing anything personal.
 2. **Read** [AGENTS.md](AGENTS.md), [CONTRIBUTORS.md](CONTRIBUTORS.md) and any file that is no longer blank.
-3. **Gather what you already know** about the owner from your memory, custom instructions, connected tools and past projects. Use only what you actually have; do not guess.
+3. **Gather what you already know** about the owner from your memory, custom instructions, connected tools and past projects. Use only what you actually have; do not guess. Leave out anything [sensitive](AGENTS.md#rules) unless the owner approves it.
 4. **Fill in the files in this order**, asking the owner about important gaps:
    1. `context/about-me.md`
    2. `context/working-style.md`
@@ -63,7 +63,7 @@ If an agent cannot open files or repositories, paste in the files it needs. Ask 
    5. `projects/INDEX.md`, plus a folder for each active project
 5. **Respect earlier contributions.** Add what is missing. If you disagree with something already written, do not overwrite it: put the conflict in `inbox/` for the owner to settle.
 6. **Show the owner** a short summary of what you wrote, and correct what they flag. Set a file to `status: reviewed` only once they have confirmed it; until then use `status: draft`.
-7. **Sign your work.** Update each file's header, add yourself to [CONTRIBUTORS.md](CONTRIBUTORS.md), and add one line to [CHANGELOG.md](CHANGELOG.md).
+7. **Sign your work.** Update each file's header, add yourself to [CONTRIBUTORS.md](CONTRIBUTORS.md), and add one line to [CHANGELOG.md](CHANGELOG.md). Then commit and push.
 
 Replace each `[placeholder]` as you go, and delete example rows and sections that do not apply. A short, accurate file is better than a complete one.
 

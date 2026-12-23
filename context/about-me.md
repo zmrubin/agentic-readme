@@ -35,6 +35,8 @@ status: blank
 
 ## People and organizations
 
+*Working context only. Leave out private details about other people.*
+
 | Name | Relationship | Useful to know |
 |---|---|---|
 | [name] | [relationship] | [note] |
