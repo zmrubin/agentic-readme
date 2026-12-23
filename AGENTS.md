@@ -16,7 +16,8 @@ This repository describes one person (the owner) and how they work with AI agent
 | Details on one kind of work (writing, code, design and so on) | [context/style-notes/](context/style-notes/README.md) |
 | A project's background | [projects/INDEX.md](projects/INDEX.md), then that project's folder |
 | Which connector or tool to use | [tools/connectors.md](tools/connectors.md), [tools/tools.md](tools/tools.md) |
-| Which agent does what, or who to hand work to | [agents/setups.md](agents/setups.md) |
+| Who does what, or who to hand work to | [agents/regular-staff/](agents/regular-staff/README.md) |
+| Which agent platforms the owner uses | [agents/setups.md](agents/setups.md) |
 | Very recent facts that are not filed yet | [inbox/](inbox/README.md) |
 
 Skip files marked `status: blank`. If `about-me.md` is blank, offer to run the [first-time setup](README.md#first-time-setup).

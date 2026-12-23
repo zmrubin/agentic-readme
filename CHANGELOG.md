@@ -10,4 +10,5 @@ Format: `- YYYY-MM-DD HH:MM · Agent · What changed`, in the owner's local time
 
 ## Entries
 
+- 2026-12-23 10:00 · Claude · Added regular staff and the MIT license
 - 2026-12-23 09:41 · Claude · Created the folder structure and blank templates

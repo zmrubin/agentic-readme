@@ -14,7 +14,8 @@ Keep who you are, how you work, which tools you use and what you are working on 
 | [context/about-me.md](context/about-me.md) | Who the owner is |
 | [context/working-style.md](context/working-style.md) | How the owner likes to work, in summary |
 | [context/style-notes/](context/style-notes/README.md) | Detailed style notes, one topic per file, added over time |
-| [agents/setups.md](agents/setups.md) | The owner's agents, their roles and who hands work to whom |
+| [agents/setups.md](agents/setups.md) | The agent platforms the owner uses, and automations |
+| [agents/regular-staff/](agents/regular-staff/README.md) | Named agents with a standing job: model, platform, responsibilities, instructions |
 | [tools/connectors.md](tools/connectors.md) | MCP servers, connectors and integrations, with how often each is used |
 | [tools/tools.md](tools/tools.md) | Apps, CLIs and services, with how often each is used |
 | [tools/retired.md](tools/retired.md) | Tools removed from the active lists |
@@ -57,7 +58,7 @@ If an agent cannot open files or repositories, paste in the files it needs. Ask 
 4. **Fill in the files in this order**, asking the owner about important gaps:
    1. `context/about-me.md`
    2. `context/working-style.md`
-   3. `agents/setups.md`, including an entry for yourself
+   3. `agents/setups.md`, including an entry for yourself, and `agents/regular-staff/` if the owner has agents with a standing job
    4. `tools/connectors.md` and `tools/tools.md`
    5. `projects/INDEX.md`, plus a folder for each active project
 5. **Respect earlier contributions.** Add what is missing. If you disagree with something already written, do not overwrite it: put the conflict in `inbox/` for the owner to settle.
@@ -65,3 +66,7 @@ If an agent cannot open files or repositories, paste in the files it needs. Ask 
 7. **Sign your work.** Update each file's header, add yourself to [CONTRIBUTORS.md](CONTRIBUTORS.md), and add one line to [CHANGELOG.md](CHANGELOG.md).
 
 Replace each `[placeholder]` as you go, and delete example rows and sections that do not apply. A short, accurate file is better than a complete one.
+
+## License
+
+[MIT](LICENSE)
